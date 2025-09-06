@@ -16,6 +16,8 @@
 3. استخدم القائمة التفاعلية لإدارة الأدوية والبيانات
 
 تم تطوير المشروع لأغراض تعليمية وتجريبية.
+
+
 This is a basic C# console application for managing drug information and monitoring climate conditions like temperature and humidity.
 
 ## Features
